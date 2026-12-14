@@ -4065,7 +4065,7 @@ background:var(--primary)!important;
   border-color: #2596be;
 }
 .settings-menu {
-  width: 120px;
+  width: 190px;
   display: none;
   position: absolute;
   right: 0;
@@ -6636,7 +6636,7 @@ width: 700PX;
     font-size: 13px;
     font-weight: 650;
     white-space: nowrap;
-    margin-top: 31px;
+    margin-top: 42px;
 }
 
 /* =========================================================
@@ -7443,4 +7443,22 @@ body:has(#linkModal.active) {
     margin: 3px 0;
     width: 100%;
     box-sizing: border-box;
+}
+
+/* Local data backup controls in Settings */
+.settings-menu button i {
+  width: 18px;
+  margin-right: 5px;
+  text-align: center;
+}
+
+#backupImportInput {
+  display: none !important;
+}
+
+@media (max-width: 600px) {
+  .settings-menu {
+    width: 190px;
+    max-width: calc(100vw - 24px);
+  }
 }
