@@ -7450,6 +7450,7 @@ body:has(#linkModal.active) {
   width: 18px;
   margin-right: 5px;
   text-align: center;
+  color:peachpuff;
 }
 
 #backupImportInput {
